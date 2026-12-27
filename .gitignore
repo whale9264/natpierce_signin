@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.log
+config.json
+.natpierce_signin_config.json
+signin.log
+*.zip
+*.7z
